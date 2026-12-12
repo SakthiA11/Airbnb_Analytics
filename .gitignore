@@ -1,0 +1,22 @@
+
+# macOS files
+.DS_Store
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Original raw datasets (download separately)
+data/raw/
+
+# Local backup and checking scripts
+airbnb_analysis_backup.py
+check_bangkok.py
+
+# Excel-generated supporting folders
+*.xlsx_files/
+
+# Large datasets and local data exports
+data/*.csv
+data/mysql_exports/
+dashboards/*/*.csv

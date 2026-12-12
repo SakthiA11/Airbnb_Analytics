@@ -1,0 +1,105 @@
+city,term,coefficient,p_value
+Amsterdam,Intercept,4.834291193422478,0.0
+Amsterdam,C(room_type)[T.Entire home/apt],0.5643392097942992,0.0
+Amsterdam,C(room_type)[T.Hotel room],0.24060626590642226,0.01548550804236218
+Amsterdam,C(room_type)[T.Shared room],-0.6862044266612539,3.416235499737105e-08
+Amsterdam,C(neighbourhood_cleansed)[T.Bijlmer-Centrum],-0.5718112621148632,2.458477766383165e-21
+Amsterdam,C(neighbourhood_cleansed)[T.Bijlmer-Oost],-0.47169914925039946,6.288701740718799e-13
+Amsterdam,C(neighbourhood_cleansed)[T.Bos en Lommer],-0.2506422669456472,9.824507773456522e-25
+Amsterdam,C(neighbourhood_cleansed)[T.Buitenveldert - Zuidas],-0.23883338498247433,1.2972237342718425e-06
+Amsterdam,C(neighbourhood_cleansed)[T.Centrum-Oost],0.02060276661846422,0.3470261859871855
+Amsterdam,C(neighbourhood_cleansed)[T.Centrum-West],0.13575711895272569,1.57465423652888e-10
+Amsterdam,C(neighbourhood_cleansed)[T.De Aker - Nieuw Sloten],-0.35424368691539254,4.2922210220083796e-08
+Amsterdam,C(neighbourhood_cleansed)[T.De Pijp - Rivierenbuurt],0.028489295683374792,0.14360281006506298
+Amsterdam,C(neighbourhood_cleansed)[T.Gaasperdam - Driemond],-0.5630924010614725,4.1515027284956896e-15
+Amsterdam,C(neighbourhood_cleansed)[T.Geuzenveld - Slotermeer],-0.38524726081399197,2.7417823899783906e-20
+Amsterdam,C(neighbourhood_cleansed)[T.IJburg - Zeeburgereiland],-0.2666726300720014,1.1717841083933648e-09
+Amsterdam,C(neighbourhood_cleansed)[T.Noord-Oost],-0.3715956178700538,2.0468431238989356e-24
+Amsterdam,C(neighbourhood_cleansed)[T.Noord-West],-0.4327333642689838,3.595320593796662e-45
+Amsterdam,C(neighbourhood_cleansed)[T.Oostelijk Havengebied - Indische Buurt],-0.1958772226780158,1.9906567005074586e-10
+Amsterdam,C(neighbourhood_cleansed)[T.Osdorp],-0.474861000100484,2.8824282037558667e-23
+Amsterdam,C(neighbourhood_cleansed)[T.Oud-Noord],-0.27259482599633483,1.0330955030052845e-20
+Amsterdam,C(neighbourhood_cleansed)[T.Oud-Oost],-0.1369316182806678,2.768092090642548e-09
+Amsterdam,C(neighbourhood_cleansed)[T.Slotervaart],-0.2936983543149449,4.444890497647038e-17
+Amsterdam,C(neighbourhood_cleansed)[T.Watergraafsmeer],-0.17520679032057362,5.310755817971102e-07
+Amsterdam,C(neighbourhood_cleansed)[T.Westerpark],-0.08127843024519349,0.0003720017439483799
+Amsterdam,C(neighbourhood_cleansed)[T.Zuid],0.0043487592075494574,0.8588232481977668
+Amsterdam,accommodates,0.16926076792939276,2.2695454093830802e-167
+Paris,Intercept,4.531697978572735,0.0
+Paris,C(room_type)[T.Entire home/apt],-0.023646136470023508,0.02150951107761938
+Paris,C(room_type)[T.Hotel room],0.5249247230027329,1.7630007216572272e-47
+Paris,C(room_type)[T.Shared room],-0.7873847312153611,1.0268495529191858e-40
+Paris,C(neighbourhood_cleansed)[T.Batignolles-Monceau],0.06698902784845678,1.0417840787991507e-05
+Paris,C(neighbourhood_cleansed)[T.Bourse],0.25518985603735966,1.4968452714068287e-59
+Paris,C(neighbourhood_cleansed)[T.Buttes-Chaumont],-0.15714727316786042,1.4709319043345942e-26
+Paris,C(neighbourhood_cleansed)[T.Entrepôt],0.10113913061885518,5.738341760134448e-14
+Paris,C(neighbourhood_cleansed)[T.Gobelins],-0.11426376951129824,3.348713330119515e-10
+Paris,C(neighbourhood_cleansed)[T.Hôtel-de-Ville],0.32938954563010886,6.227596264189676e-73
+Paris,C(neighbourhood_cleansed)[T.Louvre],0.4621587355363653,9.217016537571533e-134
+Paris,C(neighbourhood_cleansed)[T.Luxembourg],0.38592836195031405,1.0628630409533282e-92
+Paris,C(neighbourhood_cleansed)[T.Ménilmontant],-0.1645507167438242,1.6410776577996634e-28
+Paris,C(neighbourhood_cleansed)[T.Observatoire],-0.04545053294114923,0.005628583404903361
+Paris,C(neighbourhood_cleansed)[T.Opéra],0.3085713052326725,1.1608525963686727e-78
+Paris,C(neighbourhood_cleansed)[T.Palais-Bourbon],0.40104623052169885,1.739329725099687e-83
+Paris,C(neighbourhood_cleansed)[T.Panthéon],0.20885776308130394,1.7252859408575627e-30
+Paris,C(neighbourhood_cleansed)[T.Passy],0.282364125382341,4.135360586939488e-65
+Paris,C(neighbourhood_cleansed)[T.Popincourt],0.04302388889961202,0.0007586736814224518
+Paris,C(neighbourhood_cleansed)[T.Reuilly],-0.060527882354844624,0.00011787223852229995
+Paris,C(neighbourhood_cleansed)[T.Temple],0.30027150578394035,1.4578316420520746e-89
+Paris,C(neighbourhood_cleansed)[T.Vaugirard],0.10477510710571772,2.1824315488250164e-14
+Paris,C(neighbourhood_cleansed)[T.Élysée],0.4300500575205536,1.5185961636125425e-116
+Paris,accommodates,0.22946044015362757,0.0
+Bangkok,Intercept,7.208671095500007,0.0
+Bangkok,C(room_type)[T.Entire home/apt],0.06638424497061113,6.126604760486848e-13
+Bangkok,C(room_type)[T.Hotel room],0.06927749354024129,0.19520656283229687
+Bangkok,C(room_type)[T.Shared room],-1.1504261774168292,3.625060131620691e-254
+Bangkok,C(neighbourhood_cleansed)[T.Bang Bon],-0.5870966352370587,0.003737340536723957
+Bangkok,C(neighbourhood_cleansed)[T.Bang Kapi],-0.6052446838716469,2.23046324387866e-117
+Bangkok,C(neighbourhood_cleansed)[T.Bang Khae],-0.7128862395847266,6.3832713819708245e-28
+Bangkok,C(neighbourhood_cleansed)[T.Bang Khen],-0.5934689096510026,1.5775673451389944e-19
+Bangkok,C(neighbourhood_cleansed)[T.Bang Kho laen],-0.4409939505160331,1.9803204905280574e-22
+Bangkok,C(neighbourhood_cleansed)[T.Bang Khun thain],-0.6142605503359677,0.00022219012712307683
+Bangkok,C(neighbourhood_cleansed)[T.Bang Na],-0.6900474486994557,4.4232285424790285e-246
+Bangkok,C(neighbourhood_cleansed)[T.Bang Phlat],-0.8231502440061418,9.298615665900643e-247
+Bangkok,C(neighbourhood_cleansed)[T.Bang Rak],-0.13948528831896795,1.0252899931055253e-10
+Bangkok,C(neighbourhood_cleansed)[T.Bang Sue],-0.744487595620172,7.001510782746733e-241
+Bangkok,C(neighbourhood_cleansed)[T.Bangkok Noi],-0.47508122976273714,1.11304750917075e-23
+Bangkok,C(neighbourhood_cleansed)[T.Bangkok Yai],-0.5009370699968494,1.4685330288741796e-25
+Bangkok,C(neighbourhood_cleansed)[T.Bueng Kum],-0.15690702304728343,2.212833048418642e-06
+Bangkok,C(neighbourhood_cleansed)[T.Chatu Chak],-0.5360266436080928,1.5212457874172057e-126
+Bangkok,C(neighbourhood_cleansed)[T.Chom Thong],-0.6347734176688179,1.8799444953027753e-18
+Bangkok,C(neighbourhood_cleansed)[T.Din Daeng],-0.4056490551391322,5.5330998205814e-39
+Bangkok,C(neighbourhood_cleansed)[T.Don Mueang],-0.7319627966374467,1.0089320874625775e-58
+Bangkok,C(neighbourhood_cleansed)[T.Dusit],-0.47817941001401876,4.87250126792612e-19
+Bangkok,C(neighbourhood_cleansed)[T.Huai Khwang],-0.25495939425159325,1.370250385054567e-93
+Bangkok,C(neighbourhood_cleansed)[T.Khan Na Yao],-0.49648996531270445,2.4376555518293706e-11
+Bangkok,C(neighbourhood_cleansed)[T.Khlong Sam Wa],-0.6201284362271082,8.149176642011195e-08
+Bangkok,C(neighbourhood_cleansed)[T.Khlong San],-0.44850065208341106,1.5601666705989594e-70
+Bangkok,C(neighbourhood_cleansed)[T.Khlong Toei],-0.14344262222059775,6.896176858823755e-28
+Bangkok,C(neighbourhood_cleansed)[T.Lak Si],-0.8018630098572904,1.4792161626778307e-76
+Bangkok,C(neighbourhood_cleansed)[T.Lat Krabang],-0.4692647631944887,2.528775426651364e-51
+Bangkok,C(neighbourhood_cleansed)[T.Lat Phrao],-0.4284852452828983,1.228341169665297e-10
+Bangkok,C(neighbourhood_cleansed)[T.Min Buri],-0.4906725015992385,3.940523920121672e-11
+Bangkok,C(neighbourhood_cleansed)[T.Nong Chok],-0.4687344980974286,0.03439049167974902
+Bangkok,C(neighbourhood_cleansed)[T.Nong Khaem],-0.6864509705357233,0.03278112755017521
+Bangkok,C(neighbourhood_cleansed)[T.Parthum Wan],0.05332673349346044,0.05789316690004134
+Bangkok,C(neighbourhood_cleansed)[T.Phasi Charoen],-0.6661641242813923,8.413865997907511e-87
+Bangkok,C(neighbourhood_cleansed)[T.Phaya Thai],-0.3509286662999064,1.5684309543764771e-40
+Bangkok,C(neighbourhood_cleansed)[T.Phra Khanong],-0.45403882790088035,2.548712334442214e-112
+Bangkok,C(neighbourhood_cleansed)[T.Phra Nakhon],-0.45921398201665636,1.4779121378857018e-83
+Bangkok,C(neighbourhood_cleansed)[T.Pom Prap Sattru Phai],-0.3393402888862507,1.73651748107812e-23
+Bangkok,C(neighbourhood_cleansed)[T.Pra Wet],-0.5102592856646218,1.1050849104987476e-28
+Bangkok,C(neighbourhood_cleansed)[T.Rat Burana],-0.5487810321363191,2.457471476344484e-14
+Bangkok,C(neighbourhood_cleansed)[T.Ratchathewi],-0.2569724348536484,7.177188634790011e-46
+Bangkok,C(neighbourhood_cleansed)[T.Sai Mai],-0.6936121748419279,1.9999881021622497e-14
+Bangkok,C(neighbourhood_cleansed)[T.Samphanthawong],-0.08636834307499111,0.010438156015443624
+Bangkok,C(neighbourhood_cleansed)[T.Saphan Sung],-0.7882069929337163,1.0433546480012346e-26
+Bangkok,C(neighbourhood_cleansed)[T.Sathon],-0.3175588994013454,4.327719290344931e-60
+Bangkok,C(neighbourhood_cleansed)[T.Suanluang],-0.6092270809147667,1.8514620557824253e-154
+Bangkok,C(neighbourhood_cleansed)[T.Taling Chan],-0.3874674341211905,9.614058398284912e-06
+Bangkok,C(neighbourhood_cleansed)[T.Thawi Watthana],-0.21881326152458824,0.038716661400694
+Bangkok,C(neighbourhood_cleansed)[T.Thon buri],-0.7268948765345974,3.843085693343127e-276
+Bangkok,C(neighbourhood_cleansed)[T.Thung khru],-0.589996383524644,0.0009045152313347345
+Bangkok,C(neighbourhood_cleansed)[T.Wang Thong Lang],-0.4818301932394987,2.773192083074012e-10
+Bangkok,C(neighbourhood_cleansed)[T.Yan na wa],-0.4979129558005295,9.9645144696506e-88
+Bangkok,accommodates,0.1726823795059469,0.0
