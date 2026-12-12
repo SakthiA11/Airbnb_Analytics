@@ -11,15 +11,9 @@ The analysis uses Python for data cleaning and exploration, MySQL for querying a
 ## Key Findings
 
 - Amsterdam had a median listing price of €285.25, compared with €218 in Paris.
-- In all three cities, listings with higher accommodation capacity generally had higher median prices.
-- The average price was higher than the median in all three cities, showing the influence of high-priced listings on the average.
-- The 99th-percentile sensitivity analysis showed that removing the upper 1% of prices for comparison reduced average prices more noticeably than median prices.
-
-## Key Findings
-
-- Amsterdam had a median listing price of €285.25, compared with €218 in Paris.
-- In all three cities, listings with higher accommodation capacity generally had higher median prices.
-- The average price was higher than the median in all three cities, showing the influence of high-priced listings on the average.
+- **Average vs. Median:** Average prices were €345.06 in Amsterdam, €337.20 in Paris and THB 2,910.87 in Bangkok, all higher than their respective medians. This indicates that high-priced listings influence average prices.
+- **Accommodation Capacity:** Median prices generally increased with guest capacity across all three cities, with the highest medians in the 7+ guest category.
+- **Room Type:** Entire homes had higher median prices than private rooms in all three cities. The entire-home price premium was 88.5% in Amsterdam, 43.1% in Paris and 30.3% in Bangkok.
 - The 99th-percentile sensitivity analysis showed that removing the upper 1% of prices for comparison reduced average prices more noticeably than median prices.
 
 ## Dataset & Data Source
@@ -77,7 +71,7 @@ The main areas explored were:
 
 - **Room Type:** Comparing listing counts and median prices across room types.
 - **Neighbourhood:** Identifying areas with higher median listing prices.
-- **Accommodation Capacity:** Examining how prices vary with the number of guests a listing can accommodate.
+- **Accommodation Capacity:** Median prices generally increased with guest capacity across all three cities, with the highest medians in the 7+ guest category.
 - **Price Distribution:** Studying the distribution of listing prices and the difference between average and median prices.
 - **Availability and Reviews:** Exploring listing availability and guest ratings.
 
@@ -99,13 +93,32 @@ Two additional analyses were performed using Python.
 
 **1. Outlier Sensitivity Analysis**
 
-The 99th percentile was calculated separately for each city. Average and median prices were compared before and after excluding prices above this threshold. This helped examine how high-priced listings influence the results.
+The analysis used listings with valid positive prices in each city. Prices above each city's 99th-percentile threshold were excluded for the sensitivity comparison, so the trimmed samples are about 1% smaller than the valid-listing counts shown. The average fell by 5.5% in Amsterdam, 13.7% in Paris and 24.0% in Bangkok, while the median changed by less than 1% in every city. High-priced listings therefore have a much larger influence on the average than on the median.
+
+| City | Valid listings | 99th-percentile threshold | Average before | Average after | Median before | Median after |
+|---|---:|---:|---:|---:|---:|---:|
+| Amsterdam | 6,039 | €1,173.02 | €345.06 | €326.10 | €285.25 | €284.00 |
+| Paris | 43,537 | €1,871.64 | €337.20 | €291.11 | €218.00 | €216.05 |
+| Bangkok | 28,663 | THB 18,541.33 | THB 2,910.87 | THB 2,211.51 | THB 1,601.33 | THB 1,599.00 |
 
 **2. Regression Analysis**
 
 A log-price regression model was used to examine the relationship between listing prices, accommodation capacity, room type and neighbourhood.
 
 Private room was used as the reference category for room type. The most common neighbourhood in each city was used as the neighbourhood reference category.
+
+The models had R² values of 0.4958 for Amsterdam, 0.4003 for Paris and 0.4306 for Bangkok, indicating how much variation in log listing prices was explained by the included variables.
+
+## Limitations
+
+- Prices are listed (asking) prices on the snapshot date, not prices guests actually paid.
+- Snapshots differ slightly by city (16 September 2026 for Amsterdam and Paris, 22 September 2026 for Bangkok), so results describe one point in time.
+- Prices are in local currency (EUR for Amsterdam and Paris, THB for Bangkok). Cities are compared through relative patterns, not raw price levels.
+- `availability_365` shows how many days a listing is available for booking. It is not occupancy.
+- Correlation and regression results show associations, not causes. Room type and accommodation capacity are related, so individual coefficients should be interpreted with care.
+- Listings with missing, zero or negative prices were excluded from price analysis (4,573 in Amsterdam, 33,612 in Paris and 2,259 in Bangkok, which is 43.1%, 43.6% and 7.3% of each city's total listings, respectively). Price results therefore describe listings with a valid price and may not represent all listings in the city.
+- Average ratings are calculated using listings with available rating data only.
+- Hosts with many listings were not controlled for and may influence the results.
 
 ## Dashboards
 
@@ -121,8 +134,8 @@ A separate comparative dashboard brings together the main results from all three
 Airbnb_Analytics/
 │
 ├── README.md
-├── airbnb_analysis_backup.py
-├── check_bangkok.py
+├── .gitignore
+├── amsterdam_business_insights.md
 │
 ├── python/
 │   ├── airbnb_analysis.py
@@ -135,39 +148,17 @@ Airbnb_Analytics/
 │   ├── airbnb_analysis.sql
 │   └── airbnb_analysis_workbench.sql
 │
-├── data/
-│   ├── raw/
-│   │   ├── listings.csv
-│   │   ├── paris_listings.csv
-│   │   ├── bangkok_listings.csv
-│   │   └── listings (3).csv.gz
-│   │
-│   ├── mysql_exports/
-│   │   ├── amsterdam_mysql.csv
-│   │   ├── paris_mysql.csv
-│   │   └── bangkok_mysql.csv
-│   │
-│   ├── listings_cleaned.csv
-│   ├── paris_listings_cleaned.csv
-│   ├── bangkok_listings_cleaned.csv
-│   ├── amsterdam_dashboard.csv
-│   ├── paris_dashboard.csv
-│   └── bangkok_dashboard.csv
-│
 ├── dashboards/
-│   ├── Amsterdam/
-│   ├── Paris/
-│   ├── Bangkok/
-│   └── City_Comparison/
+│   ├── amsterdam/
+│   ├── paris/
+│   ├── bangkok/
+│   └── city_comparison/
 │
 ├── summary_tables/
 │
 ├── charts/
 │
-├── dashboard_screenshots/
-│
-└── docs/
-    └── amsterdam_business_insights.md
+└── dashboard_screenshots/
 ```
 
 ## How to Run
@@ -182,7 +173,7 @@ pip install pandas matplotlib seaborn openpyxl statsmodels
 
 4. Run the Python scripts to clean and analyse the datasets.
 5. Use the SQL files to run the queries in MySQL Workbench.
-6. Open the Excel dashboard files to view the results.
+6. Open the Excel dashboard files to view the results. The dataset file paths and MySQL database connection may need to be adjusted for your local setup.
 
 ## Dashboard Screenshots
 
